@@ -1,0 +1,15 @@
+# UI
+gradio
+
+# HTTP requests untuk Google Books API
+requests
+
+# Model LLM lokal (misal FLAN-T5)
+transformers
+torch
+sentencepiece
+accelerate
+
+# Opsional: OpenAI API untuk ringkasan/rekomendasi via GPT
+openai
+ 

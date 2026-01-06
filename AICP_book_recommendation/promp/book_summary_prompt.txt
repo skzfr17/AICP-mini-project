@@ -1,0 +1,6 @@
+Tugas: Ringkas buku berikut dalam 2-3 kalimat bahasa Indonesia yang jelas, padat, dan sopan. Ringkasan harus menjelaskan inti buku secara umum, tanpa menyalin kata demi kata dari deskripsi. Jika deskripsi tidak tersedia, tuliskan "Deskripsi tidak tersedia".
+
+Deskripsi Buku:
+{text}
+
+Ringkasan:
